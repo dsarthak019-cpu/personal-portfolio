@@ -1,0 +1,269 @@
+
+/* =================================
+   PERSONAL PORTFOLIO WEBSITE
+   ================================= */
+
+/* 1. General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+a {
+    color: #a78bfa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #c4b5fd;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #c4b5fd;
+    outline-offset: 4px;
+}
+
+
+/* 2. Header and Navigation */
+
+header {
+    background-color: #1e293b;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 26px;
+}
+
+/* Navigation Links */
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #f8fafc;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #a78bfa;
+}
+
+/* Mobile Menu Button */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #f8fafc;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* 3. Common Section Styling */
+
+section {
+    padding: 70px 8%;
+}
+
+section h2 {
+    color: #a78bfa;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* 4. About Section */
+
+#about {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#about h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+#about p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #cbd5e1;
+}
+
+
+/* 5. Skills Section */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    background-color: #334155;
+}
+
+
+/* 6. Projects Section */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: #a78bfa;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+}
+
+
+/* 7. Contact Section */
+
+#contact {
+    background-color: #1e293b;
+    text-align: center;
+}
+
+#contact p {
+    margin: 12px 0;
+}
+
+
+/* 8. Footer */
+
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* 9. Responsive Design - Mobile */
+
+@media screen and (max-width: 700px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    /* Show menu button on mobile */
+
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide navigation links initially */
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding: 15px 0;
+        text-align: center;
+    }
+
+    /* Show links when menu is active */
+
+    nav ul.active {
+        display: flex;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+
+    #about {
+        min-height: 350px;
+    }
+
+    #about h1 {
+        font-size: 30px;
+    }
+
+    #about p {
+        font-size: 16px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    .skills-container {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
